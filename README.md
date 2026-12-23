@@ -15,6 +15,8 @@ including my own open-source AI agent.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+[![X](https://img.shields.io/badge/X-@PinkuMeher_-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/PinkuMeher_)
+
 ## 🚀 Featured projects
 
 ### [📎 Openclippy — your own autonomous AI agent](https://github.com/PinkuMeher/openclippy)
